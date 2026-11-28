@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Modelo de relatório técnico de preservação de conversa de WhatsApp, com hash SHA-256 e cadeia de custódia. Caso fictício, para demonstrar a metodologia.">
+  <meta name="theme-color" content="#071018">
+  <title>Modelo: preservação de WhatsApp — Paiva Lab</title>
+  <link rel="stylesheet" href="../../project.css">
+  <style>
+    .doc{max-width:860px}
+    .doc h2{margin-top:0}
+    .doc p,.doc li{color:var(--muted)}
+    .doc ol,.doc ul{padding-left:1.2em}
+    .doc li{margin:6px 0}
+    .banner{border:1px solid var(--amber);color:var(--amber);border-radius:14px;padding:14px 18px;margin:24px 0;font-size:.95rem}
+    .tbl{width:100%;border-collapse:collapse;font-size:.88rem;margin:16px 0}
+    .tbl th,.tbl td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+    .tbl th{color:var(--text);background:rgba(16,30,43,.8)}
+    .tbl td{color:var(--muted)}
+    .hash{font-family:ui-monospace,Consolas,monospace;font-size:.78rem;word-break:break-all;color:#afc0cd}
+    .meta{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}
+    .meta div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+    .meta b{display:block;color:var(--text);font-size:.85rem}
+    .meta span{color:var(--muted);font-size:.85rem}
+    @media(max-width:700px){.meta{grid-template-columns:1fr}.tbl{font-size:.8rem}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="../../index.html"><span>P//</span> PAIVA LAB</a>
+      <a class="back" href="../index.html">← Voltar à perícia digital</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow">Modelo de relatório · Preservação de prova digital</div>
+      <div class="status-row">
+        <span class="pill sanitized">Caso fictício</span>
+        <span class="pill">WhatsApp</span>
+      </div>
+      <h1>Relatório técnico de preservação de conversa de WhatsApp</h1>
+      <div class="banner"><b>Modelo demonstrativo.</b> Pessoas, números, datas, arquivos e hashes são fictícios. Este documento mostra a estrutura e a metodologia de um relatório real e não se refere a nenhum caso existente.</div>
+      <div class="meta">
+        <div><b>Relatório</b><span>PL-PD-0000/2026 (modelo)</span></div>
+        <div><b>Solicitante</b><span>Escritório Exemplo Advogados, em nome de "Pessoa A"</span></div>
+        <div><b>Objeto</b><span>Conversa entre "Pessoa A" e o contato "Pessoa B" (+55 31 9XXXX-0000)</span></div>
+        <div><b>Data da coleta</b><span>10/11/2026, 14h05 às 15h20 (horário de Brasília)</span></div>
+      </div>
+    </section>
+
+    <section class="section"><div class="container doc">
+      <h2>1. Objetivo</h2>
+      <p>Preservar o conteúdo da conversa de WhatsApp entre "Pessoa A", titular do aparelho, e o contato "Pessoa B", no período de 01/09/2026 a 10/11/2026, de forma que a integridade do material possa ser verificada depois por qualquer perito.</p>
+      <p>Este relatório <b>não</b> conclui sobre autoria, intenção ou veracidade do que foi dito na conversa. Ele registra o que estava no aparelho no momento da coleta e como foi coletado.</p>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>2. Quesitos</h2>
+      <ol>
+        <li>A conversa indicada estava presente no aparelho do titular na data da coleta?</li>
+        <li>Qual o número de telefone vinculado ao contato "Pessoa B" na conversa?</li>
+        <li>O material coletado permite verificar se houve alteração posterior?</li>
+      </ol>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>3. Autorização e equipamento</h2>
+      <ul>
+        <li>Coleta feita com autorização por escrito do titular do aparelho (termo assinado em 10/11/2026, anexo A), na presença dele.</li>
+        <li>Aparelho: smartphone Android, modelo e IMEI registrados no termo de custódia (anexo B). O aparelho não foi desbloqueado por meio técnico nem teve o sistema alterado.</li>
+        <li>Estação de análise: computador do perito, com data e hora sincronizadas por NTP antes da coleta.</li>
+      </ul>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>4. Procedimento</h2>
+      <ol>
+        <li>Registro em foto do aparelho, da tela de bloqueio e da tela "Sobre o telefone" (modelo, versão do sistema).</li>
+        <li>Abertura do WhatsApp pelo titular; registro do número da conta (Configurações → Perfil) e da versão do aplicativo.</li>
+        <li>Gravação de tela contínua, com o recurso nativo do Android, percorrendo a conversa do início do período até a última mensagem e abrindo o perfil do contato para mostrar o número.</li>
+        <li>Exportação da conversa pelo recurso nativo "Exportar conversa", com mídia.</li>
+        <li>Capturas de tela das mensagens indicadas pelo solicitante (14 imagens).</li>
+        <li>Transferência dos arquivos por cabo USB para a estação de análise e cálculo imediato do hash SHA-256 de cada arquivo.</li>
+        <li>Cópia de trabalho feita a partir dos originais; os originais ficaram guardados sem alteração, com hash registrado.</li>
+      </ol>
+      <p>Ferramentas: recursos nativos do Android e do WhatsApp para a coleta; <code>sha256sum</code> (GNU coreutils) para os hashes. A versão de cada ferramenta é registrada no anexo B.</p>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>5. Material preservado</h2>
+      <table class="tbl">
+        <thead><tr><th>Arquivo</th><th>Conteúdo</th><th>SHA-256</th></tr></thead>
+        <tbody>
+          <tr><td>WhatsApp Chat - Contato B.zip</td><td>Exportação nativa com mídia</td><td class="hash">1120dbd2c6d2df87f9f22d727ed4d7d908f250d96beabbf39dcb2cc875fbeb9b</td></tr>
+          <tr><td>_chat.txt</td><td>Texto da conversa extraído do .zip</td><td class="hash">553b680b8f4b5c88f52279c959bfb8823c636e1e15399332a4468a7e420f0699</td></tr>
+          <tr><td>gravacao-tela-2026-11-10.mp4</td><td>Gravação de tela contínua (12 min)</td><td class="hash">58392884ad6c6bba9f694bfad6ea30304e07d569fbfdba3dcd4f668a2fd68eda</td></tr>
+          <tr><td>capturas-001-014.zip</td><td>14 capturas de tela</td><td class="hash">cb7b47b1f1a88d46e76f92dff783ceb1fc59796533a9c2faf7ea2b6633f18815</td></tr>
+          <tr><td>pacote-final.zip</td><td>Todos os arquivos acima e os anexos</td><td class="hash">232fa68ebd90f40ea552c4d8ab98d9321ce3b94742551d8492322dc4c281ca20</td></tr>
+        </tbody>
+      </table>
+      <p>Para verificar: calcular o SHA-256 do arquivo recebido (por exemplo, <code>sha256sum pacote-final.zip</code> no Linux ou <code>Get-FileHash pacote-final.zip</code> no Windows) e comparar com a tabela. Qualquer alteração, mesmo de um único byte, gera um hash diferente.</p>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>6. Cadeia de custódia</h2>
+      <table class="tbl">
+        <thead><tr><th>Data e hora</th><th>Etapa</th><th>Responsável</th></tr></thead>
+        <tbody>
+          <tr><td>10/11/2026 14h05</td><td>Reconhecimento e fotos do aparelho</td><td>Perito, na presença do titular</td></tr>
+          <tr><td>10/11/2026 14h12</td><td>Gravação de tela e exportação da conversa</td><td>Titular, orientado pelo perito</td></tr>
+          <tr><td>10/11/2026 15h02</td><td>Transferência por USB e cálculo de hash</td><td>Perito</td></tr>
+          <tr><td>10/11/2026 15h20</td><td>Devolução do aparelho ao titular</td><td>Perito → titular</td></tr>
+          <tr><td>11/11/2026 09h00</td><td>Conferência dos hashes e entrega do pacote ao solicitante</td><td>Perito → solicitante</td></tr>
+        </tbody>
+      </table>
+      <p>Procedimento alinhado ao art. 158-A e seguintes do Código de Processo Penal e à ABNT NBR ISO/IEC 27037, aplicados por analogia em processos cíveis e trabalhistas.</p>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>7. Respostas aos quesitos</h2>
+      <ol>
+        <li><b>Sim.</b> A conversa estava presente no aparelho em 10/11/2026, conforme a gravação de tela e a exportação (itens 3 e 4 do procedimento).</li>
+        <li>O contato "Pessoa B" estava vinculado ao número <b>+55 31 9XXXX-0000</b>, exibido no perfil do contato aos 11 min 40 s da gravação de tela.</li>
+        <li><b>Sim.</b> Os hashes SHA-256 da seção 5 permitem verificar se qualquer arquivo foi alterado depois da coleta.</li>
+      </ol>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>8. Limitações</h2>
+      <ul>
+        <li>A coleta registra o que estava no aparelho do titular. Mensagens apagadas antes da coleta, ou apagadas apenas no aparelho da outra parte, podem não aparecer.</li>
+        <li>O número vinculado ao contato não prova, sozinho, quem estava usando o aparelho da outra parte.</li>
+        <li>Não houve extração física nem acesso ao banco de dados interno do WhatsApp. Se for necessário recuperar mensagens apagadas, isso exige outro procedimento, com nova autorização.</li>
+      </ul>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>9. Anexos</h2>
+      <ul>
+        <li>A. Termo de autorização do titular</li>
+        <li>B. Termo de custódia: aparelho, IMEI, versões de sistema, aplicativo e ferramentas</li>
+        <li>C. Fotos do aparelho e das telas de identificação</li>
+        <li>D. Pacote com os arquivos da seção 5</li>
+      </ul>
+      <p>Belo Horizonte, 11/11/2026. Assinatura do perito responsável.</p>
+    </div></section>
+
+    <section class="section">
+      <div class="container cta">
+        <div>
+          <div class="eyebrow">PRECISA DE UM RELATÓRIO ASSIM?</div>
+          <h2>Preserve a prova antes que ela suma.</h2>
+          <p>Mensagens podem ser apagadas e contas, desativadas. Quanto antes a coleta, melhor.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:pedrophfpaiva@gmail.com?subject=Preserva%C3%A7%C3%A3o%20de%20WhatsApp">Falar sobre um caso</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>PAIVA LAB // AI · RISK · AUTOMATION</span>
+    <span>Modelo: preservação de WhatsApp</span>
+  </footer>
+</body>
+</html>

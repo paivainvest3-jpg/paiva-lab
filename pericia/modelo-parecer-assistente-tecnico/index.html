@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Modelo de parecer de assistente técnico sobre laudo pericial de prints de WhatsApp: pontos técnicos, quesitos complementares e conclusão. Caso fictício.">
+  <meta name="theme-color" content="#071018">
+  <title>Modelo: parecer de assistente técnico — Paiva Lab</title>
+  <link rel="stylesheet" href="../../project.css">
+  <style>
+    .doc{max-width:860px}
+    .doc h2{margin-top:0}
+    .doc p,.doc li{color:var(--muted)}
+    .doc ol,.doc ul{padding-left:1.2em}
+    .doc li{margin:6px 0}
+    .banner{border:1px solid var(--amber);color:var(--amber);border-radius:14px;padding:14px 18px;margin:24px 0;font-size:.95rem}
+    .tbl{width:100%;border-collapse:collapse;font-size:.88rem;margin:16px 0}
+    .tbl th,.tbl td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+    .tbl th{color:var(--text);background:rgba(16,30,43,.8)}
+    .tbl td{color:var(--muted)}
+    .hash{font-family:ui-monospace,Consolas,monospace;font-size:.78rem;word-break:break-all;color:#afc0cd}
+    .meta{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}
+    .meta div{border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+    .meta b{display:block;color:var(--text);font-size:.85rem}
+    .meta span{color:var(--muted);font-size:.85rem}
+    @media(max-width:700px){.meta{grid-template-columns:1fr}.tbl{font-size:.8rem}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="../../index.html"><span>P//</span> PAIVA LAB</a>
+      <a class="back" href="../index.html">← Voltar à perícia digital</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="eyebrow">Modelo de parecer · Assistente técnico</div>
+      <div class="status-row">
+        <span class="pill sanitized">Caso fictício</span>
+        <span class="pill">Processo trabalhista</span>
+      </div>
+      <h1>Parecer técnico sobre laudo pericial de prints de WhatsApp</h1>
+      <div class="banner"><b>Modelo demonstrativo.</b> Processo, partes, perito, datas e conteúdo são fictícios. O documento mostra a estrutura e o tipo de análise de um parecer real e não se refere a nenhum caso existente.</div>
+      <div class="meta">
+        <div><b>Processo</b><span>0000000-00.2026.5.03.0000 (fictício), Vara do Trabalho de Belo Horizonte</span></div>
+        <div><b>Assistente técnico de</b><span>Reclamada, "Empresa Exemplo Ltda."</span></div>
+        <div><b>Laudo analisado</b><span>Laudo pericial do perito do juízo, juntado em 20/10/2026</span></div>
+        <div><b>Material examinado</b><span>Laudo, 9 capturas de tela juntadas pelo reclamante e quesitos das partes</span></div>
+      </div>
+    </section>
+
+    <section class="section"><div class="container doc">
+      <h2>1. Objeto</h2>
+      <p>Avaliar se a metodologia e as evidências do laudo pericial sustentam a conclusão de que as capturas de tela juntadas pelo reclamante "são autênticas e reproduzem fielmente mensagens enviadas pelo gerente da reclamada".</p>
+      <p>Este parecer <b>não afirma que as mensagens são falsas</b>. Ele avalia se o exame feito permite chegar à conclusão do laudo.</p>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>2. Resumo do laudo</h2>
+      <p>O perito do juízo examinou 9 capturas de tela em PDF, impressas e digitalizadas pelo reclamante. A análise foi visual: diagramação, fontes, ícones e horários compatíveis com o WhatsApp. Não foi examinado o aparelho do reclamante nem o do gerente. O laudo conclui pela autenticidade das mensagens e pela autoria do gerente, com base no nome do contato exibido no topo das capturas.</p>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>3. Pontos técnicos</h2>
+      <table class="tbl">
+        <thead><tr><th>#</th><th>Ponto do laudo</th><th>Análise técnica</th></tr></thead>
+        <tbody>
+          <tr><td>3.1</td><td>Exame feito sobre capturas impressas e digitalizadas</td><td>Uma captura de tela é uma imagem. Ela pode ser editada ou montada com ferramentas comuns, sem deixar sinal visível depois de impressa e digitalizada. A impressão também elimina os metadados do arquivo original (data de criação, aparelho, resolução).</td></tr>
+          <tr><td>3.2</td><td>Ausência de hash e de cadeia de custódia</td><td>O laudo não registra hash de nenhum arquivo nem quem guardou o material desde a coleta. Sem isso, não é possível verificar se o que foi examinado é idêntico ao que existia no aparelho (CPP, art. 158-A e seguintes; ABNT NBR ISO/IEC 27037).</td></tr>
+          <tr><td>3.3</td><td>Fonte original não examinada</td><td>Não houve exame do aparelho, nem exportação da conversa, nem cópia do banco de dados do aplicativo. São esses os meios que permitiriam conferir se as mensagens existem na conversa e em que ordem.</td></tr>
+          <tr><td>3.4</td><td>Autoria inferida pelo nome do contato</td><td>O nome exibido no topo da conversa é o que o próprio dono do aparelho cadastrou na agenda, e pode ser alterado por ele a qualquer momento. O número de telefone do contato não aparece em nenhuma das capturas.</td></tr>
+          <tr><td>3.5</td><td>Horários "compatíveis"</td><td>Os horários exibidos dependem do relógio do aparelho, que pode ser ajustado manualmente. Sem a fonte original, não há como confirmar a data e a hora das mensagens.</td></tr>
+          <tr><td>3.6</td><td>Metodologia não reproduzível</td><td>O laudo não informa ferramentas, versões nem o passo a passo do exame. Outro perito não consegue repetir o trabalho e chegar ao mesmo resultado.</td></tr>
+        </tbody>
+      </table>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>4. O que o exame permite e o que não permite afirmar</h2>
+      <div class="grid-2">
+        <article class="card"><h3>Permite</h3><p>As imagens têm aparência compatível com a interface do WhatsApp.</p></article>
+        <article class="card"><h3>Não permite</h3><p>Afirmar que as mensagens existiram com esse conteúdo e nessa ordem, em que data foram enviadas, nem quem as enviou.</p></article>
+      </div>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>5. Quesitos complementares sugeridos</h2>
+      <ol>
+        <li>Qual o hash dos arquivos examinados, e quando e por quem foram coletados?</li>
+        <li>O perito examinou o aparelho de onde as capturas foram feitas? Se não, por quê?</li>
+        <li>Qual o número de telefone vinculado ao contato exibido nas capturas?</li>
+        <li>Quais ferramentas e versões foram usadas, e qual o procedimento passo a passo?</li>
+        <li>O exame visual é capaz de detectar uma captura editada ou montada? Com que método?</li>
+        <li>O perito pode fazer a exportação da conversa no aparelho do reclamante, na presença dos assistentes técnicos, com cálculo de hash?</li>
+      </ol>
+    </div></section>
+
+    <section class="section"><div class="container doc">
+      <h2>6. Conclusão</h2>
+      <p>O exame descrito no laudo foi visual e feito sobre cópias impressas, sem hash, sem cadeia de custódia e sem acesso à fonte original. Esse método <b>não sustenta</b> a conclusão de autenticidade das mensagens nem a de autoria pelo gerente da reclamada.</p>
+      <p>Para que a questão seja respondida tecnicamente, recomenda-se a coleta na fonte: exportação da conversa no aparelho do reclamante e, se possível, no do gerente, com gravação de tela, cálculo de hash e acompanhamento dos assistentes técnicos das duas partes.</p>
+      <p>Belo Horizonte, 30/10/2026. Assinatura do assistente técnico.</p>
+    </div></section>
+
+    <section class="section">
+      <div class="container cta">
+        <div>
+          <div class="eyebrow">TEM UM LAUDO PARA REVISAR?</div>
+          <h2>Um laudo frágil pode decidir o processo.</h2>
+          <p>Envie o laudo e os quesitos. Respondo com os pontos técnicos que valem ser questionados, o prazo e o orçamento.</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:pedrophfpaiva@gmail.com?subject=Parecer%20de%20assistente%20t%C3%A9cnico">Falar sobre um caso</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>PAIVA LAB // AI · RISK · AUTOMATION</span>
+    <span>Modelo: parecer de assistente técnico</span>
+  </footer>
+</body>
+</html>
